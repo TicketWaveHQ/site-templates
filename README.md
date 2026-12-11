@@ -1,10 +1,10 @@
 # site-templates
 
-An Astro starter for small-business marketing sites. The same skeleton I use to ship £200 client sites in 7 days.
+An Astro starter for small-business marketing sites: the skeleton behind the small-business sites we build.
 
 Static-first, zero-JS by default, near-perfect Core Web Vitals on cheap hosting. Every customer-facing string lives in **one config file**, so a new site is a 30-minute job: edit `src/site.config.ts`, set a domain in `astro.config.mjs`, and ship.
 
-Built by [@sansware](https://github.com/sansware) (Jordan Gilbert, [bio](https://ukwebmarketing.com/jordan)).
+Built by [@sansware](https://github.com/sansware) (Jordan Gilbert, [bio](https://dacros.com/jordan)).
 
 [![Built with Astro](https://astro.badg.es/v2/built-with-astro/tiny.svg)](https://astro.build)
 
@@ -203,6 +203,6 @@ MIT. Use it for client work, fork it, sell sites built on top of it — no attri
 
 ## Maintainer
 
-Built and maintained by **Jordan Gilbert** ([@sansware](https://github.com/sansware)) — founder of [UK Web Marketing](https://ukwebmarketing.com). Twenty-plus years building websites, since primary school in 2006. This is the same template I use day-to-day for production small-business sites across the £49–£695 client tier.
+Built and maintained by **Jordan Gilbert** ([@sansware](https://github.com/sansware)), founder of [Dacros](https://dacros.com) (formerly VerySEOly). Building for the web since 2006. This is the same template we use for production small-business sites.
 
-If you find a bug or want a feature, open an issue or PR. Security issues — see [SECURITY.md](./SECURITY.md).
+If you find a bug or want a feature, open an issue or PR. Security issues: see [SECURITY.md](./SECURITY.md).
