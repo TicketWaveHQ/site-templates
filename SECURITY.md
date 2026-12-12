@@ -4,7 +4,7 @@
 
 If you find a security issue in this template, please **do not** open a public GitHub issue.
 
-Email **security@ukwebmarketing.com** with:
+Email **security@ticketwavehq.com** with:
 
 - A description of the issue
 - Steps to reproduce

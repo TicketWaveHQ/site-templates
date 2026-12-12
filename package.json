@@ -5,8 +5,8 @@
   "private": true,
   "description": "Astro starter used by UK Web Marketing for £49-£695 client tier sites. Self-hosted fonts, EU-sovereign, ships with sitemap + robots + analytics-free defaults.",
   "license": "MIT",
-  "author": "Jordan Gilbert <jordan@sansware.tech>",
-  "homepage": "https://ukwebmarketing.com",
+  "author": "Jordan Gilbert <hello@ticketwavehq.com>",
+  "homepage": "https://dacros.com",
   "repository": {
     "type": "git",
     "url": "https://github.com/sansware/site-templates"
