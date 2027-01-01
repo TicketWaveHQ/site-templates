@@ -15,7 +15,7 @@ You should receive an acknowledgement within 2 working days. We aim to ship a fi
 
 ## Scope
 
-This template is consumed by many UK Web Marketing client sites. Issues that meaningfully apply across consumers — for example template-injection, default-config disclosure, weak CSP defaults, or insecure form-handling examples — are in scope.
+This template is consumed by many Dacros client sites. Issues that meaningfully apply across consumers — for example template-injection, default-config disclosure, weak CSP defaults, or insecure form-handling examples — are in scope.
 
 Issues affecting a single live deployment (rather than the template itself) should be reported to the operator of that site.
 

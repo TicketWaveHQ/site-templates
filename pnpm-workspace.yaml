@@ -1,0 +1,10 @@
+minimumReleaseAgeExclude:
+  - '@astrojs/internal-helpers@0.14.2'
+  - '@astrojs/runtime@0.1.9'
+  - '@astrojs/vite-plugin-astro@0.1.10'
+  - astro@7.5.8
+# Newer versions of two build-time parts that Astro asks for, with their security fixes (read 1 January 2027).
+# Remove a line once Astro asks for that version itself.
+overrides:
+  css-select: ^7.0.0
+  css-what: ^8.1.0

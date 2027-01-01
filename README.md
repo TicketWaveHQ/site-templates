@@ -4,7 +4,7 @@ An Astro starter for small-business marketing sites: the skeleton behind the sma
 
 Static-first, zero-JS by default, near-perfect Core Web Vitals on cheap hosting. Every customer-facing string lives in **one config file**, so a new site is a 30-minute job: edit `src/site.config.ts`, set a domain in `astro.config.mjs`, and ship.
 
-Built by [@sansware](https://github.com/sansware) (Jordan Gilbert, [bio](https://dacros.com/jordan)).
+Built by [@eu-jordangilbert](https://github.com/eu-jordangilbert) (Jordan Gilbert, [bio](https://dacros.com/jordan)).
 
 [![Built with Astro](https://astro.badg.es/v2/built-with-astro/tiny.svg)](https://astro.build)
 
@@ -23,7 +23,7 @@ Built by [@sansware](https://github.com/sansware) (Jordan Gilbert, [bio](https:/
 
 | Layer | Choice | Why |
 |---|---|---|
-| Framework | [Astro](https://astro.build) 5 | Zero JS by default. Ships HTML; hydrates only what you tell it to. |
+| Framework | [Astro](https://astro.build) 7 | Zero JS by default. Ships HTML; hydrates only what you tell it to. |
 | Hosting | [Cloudflare Pages](https://pages.cloudflare.com) (or Vercel) | Global edge cache, free tier, automatic HTTPS. |
 | Forms | [Formspree](https://formspree.io) (default) or any webhook | No backend needed. Swap the action URL in `contact.astro`. |
 | Email | None in the template (optional) | Static-only, so nothing here sends email. A site that needs transactional email sends it from an account in the client's own name: see [Transactional email](#transactional-email). |
@@ -45,7 +45,7 @@ I have shipped 200+ small-business sites on this skeleton. Some patterns hold up
 
 ```bash
 # 1. Scaffold a new project from this template
-pnpm create astro@latest -- --template github:sansware/site-templates my-client-site
+pnpm create astro@latest -- --template github:TicketWaveHQ/site-templates my-client-site
 
 # 2. Install dependencies
 cd my-client-site
@@ -163,7 +163,7 @@ The template sends no email and names no email variable: it ships static-only. W
 
 Both work. Cloudflare Pages has the more generous free tier; Vercel has better preview deploys.
 
-For EU-sovereign region-pinning, see the [sovereignty checklist](https://github.com/sansware/eu-sovereignty-checklist).
+For EU-sovereign region-pinning, see the [sovereignty checklist](https://github.com/TicketWaveHQ/eu-sovereignty-checklist).
 
 ## File structure
 
@@ -203,6 +203,6 @@ MIT. Use it for client work, fork it, sell sites built on top of it — no attri
 
 ## Maintainer
 
-Built and maintained by **Jordan Gilbert** ([@sansware](https://github.com/sansware)), founder of [Dacros](https://dacros.com) (formerly VerySEOly). Building for the web since 2006. This is the same template we use for production small-business sites.
+Built and maintained by **Jordan Gilbert** ([@eu-jordangilbert](https://github.com/eu-jordangilbert)), founder of [Dacros](https://dacros.com) (formerly VerySEOly). Building for the web since 2006. This is the same template we use for production small-business sites.
 
 If you find a bug or want a feature, open an issue or PR. Security issues: see [SECURITY.md](./SECURITY.md).
