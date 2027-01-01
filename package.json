@@ -9,10 +9,10 @@
   "homepage": "https://dacros.com",
   "repository": {
     "type": "git",
-    "url": "https://github.com/sansware/site-templates"
+    "url": "https://github.com/TicketWaveHQ/site-templates"
   },
   "bugs": {
-    "url": "https://github.com/sansware/site-templates/issues"
+    "url": "https://github.com/TicketWaveHQ/site-templates/issues"
   },
   "keywords": [
     "astro",
@@ -22,13 +22,16 @@
     "uk",
     "marketing"
   ],
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview"
   },
   "dependencies": {
-    "astro": "^5.0.0",
-    "@astrojs/sitemap": "^3.0.0"
+    "astro": "^7.5.8",
+    "@astrojs/sitemap": "^3.7.4"
   }
 }
